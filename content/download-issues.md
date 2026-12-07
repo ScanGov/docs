@@ -1,6 +1,7 @@
 ---
 title: "Download issues"
 date: 2026-07-20
+modified: 2026-12-06
 description: "Export ScanGov issues as CSV, JSON, or Markdown for spreadsheets, project boards, or AI coding agents."
 icon: "fa-solid fa-download"
 category: "product"
@@ -24,7 +25,7 @@ Download issues exports your site's audit findings as a file, instead of a read-
 Every row/entry includes the standard that's failing, why it matters, a description, the affected
 page (or "Sitewide" for domain-level checks like a missing `security.txt`), and a link to the
 [standard](/standards) for more detail. Where available, it also includes a user story describing
-who's affected and why.
+who's affected and why. Accessibility issues list the [WCAG](/wcag) level and rule they match.
 
 ## Why it matters
 

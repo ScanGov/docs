@@ -1,7 +1,7 @@
 ---
 title: "Indicators"
 date: 2025-03-25
-modified: 2026-07-17
+modified: 2026-12-06
 description: "About ScanGov indicators."
 icon: "fa-solid fa-chart-simple"
 category: "getting-started"
@@ -12,7 +12,7 @@ topics:
 [ScanGov Standards](https://standards.scangov.org) are grouped into these topical indicators:
 
 - Botability — how well bots and crawlers can read and index your site
-- Accessibility — how usable your site is for people using assistive technology
+- Accessibility — how usable your site is for people using assistive technology (see [WCAG](/wcag))
 - Usability — how easy your site is to find, navigate, and use
 - Security — how well your site protects visitors and their data
 - Readability — whether your content reads at a level most people can understand

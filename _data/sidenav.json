@@ -13,6 +13,7 @@
     { "title": "Broken links", "url": "/broken-links/", "icon": "fa-solid fa-link-slash" },
     { "title": "Indicators", "url": "/indicators/", "icon": "fa-solid fa-chart-simple" },
     { "title": "Readability", "url": "/readability/", "icon": "fa-solid fa-book-open" },
+    { "title": "WCAG", "url": "/wcag/", "icon": "fa-solid fa-universal-access" },
     { "title": "Filters", "url": "/filters/", "icon": "fa-solid fa-filter" },
     { "title": "Data", "url": "/data/", "icon": "fa-solid fa-table" },
     { "title": "Status", "url": "/status/", "icon": "fa-solid fa-check-circle" }
