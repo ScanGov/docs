@@ -1,6 +1,7 @@
 ---
 title: "Tasklist"
 date: 2026-07-17
+modified: 2026-12-06
 description: "How to use the ScanGov tasklist to prioritize fixes."
 icon: "fa-solid fa-square-check"
 category: "getting-started"
@@ -18,6 +19,8 @@ Every site has a tasklist — a prioritized list of the [standards](/standards) 
 ## Filtering by indicator
 
 Use the tabs at the top of the tasklist to filter by [indicator](/indicators) (Botability, Accessibility, Usability, Security, Readability), or view "All" to see everything at once.
+
+On the Accessibility tab, select the WCAG tab to see only the issues for your site's [WCAG target](/wcag).
 
 ## Getting issue details
 

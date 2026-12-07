@@ -1,7 +1,7 @@
 ---
 title: "Standards"
 date: 2025-02-01
-modified: 2026-07-17
+modified: 2026-12-06
 author: ScanGov
 description: "Our digital experience standards."
 icon: "fa-solid fa-certificate"
@@ -20,6 +20,8 @@ videos:
 - Public policy (laws, executive orders, agency mandates)
 - Established web protocol/guidelines
 - Widely accepted best practices
+
+See [WCAG](/wcag) for how accessibility standards match WCAG rules.
 
 ## Suggest
 
