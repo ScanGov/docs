@@ -18,29 +18,30 @@ redirects:
     - from: /standards-feedback/
       to: /feedback/
     - from: /support/
-      to: /supporters/
+      to: /help/
     - from: /scangov-accessibility-statement/
       to: /accessibility-statement/
     - from: /sitemap/
-      to: /sitemaps/
+      to: https://standards.scangov.org/sitemaps-org/
     - from: /robots/
-      to: /robots-txt/
+      to: https://standards.scangov.org/robots/
     - from: /blog/index.html
-      to: /news/
+      to: https://scangov.com/news/
     - from: /scores/
       to: /grades/
     - from: /overall/
       to: /grades/
 ---
+{%- set dest = redirect.to if redirect.to.indexOf("http") == 0 else site.url + redirect.to -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <title>Redirecting...</title>
-    <meta http-equiv="refresh" content="0; url={{ redirect.to }}">
-    <link rel="canonical" href="{{ redirect.to }}">
+    <meta http-equiv="refresh" content="0; url={{ dest }}">
+    <link rel="canonical" href="{{ dest }}">
 </head>
 <body>
-    <p>Redirecting to <a href="{{ redirect.to }}">{{ redirect.to }}</a></p>
+    <p>Redirecting to <a href="{{ dest }}">{{ dest }}</a></p>
 </body>
 </html>
