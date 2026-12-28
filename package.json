@@ -8,7 +8,9 @@
 		"build-ghpages": "npm run concat:css && npx @11ty/eleventy --pathprefix=/docs/",
 		"concat:css": "cat public/css/scangov.css public/assets/bootstrap/css/bootstrap.css public/assets/font-awesome/css/all.css > scripts/bundle.css",
 		"start": "node scripts/getcomponents.js --local && npm run concat:css && npx @11ty/eleventy --serve --quiet",
-		"generate-content-json": "node scripts/generate-content-json.mjs"
+		"generate-content-json": "node scripts/generate-content-json.mjs",
+		"serve": "node scripts/serve-site.mjs",
+		"a11y": "ramp-check"
 	},
 	"repository": {
 		"type": "git",
@@ -47,5 +49,9 @@
 		},
 		"liquidjs": "^10.27.2",
 		"postcss": "^8.5.23"
+	},
+	"devDependencies": {
+		"@playwright/test": "1.63.0",
+		"ramp-check": "github:Mayor-s-Office-of-Innovation/ramp-check#ca23f40"
 	}
 }

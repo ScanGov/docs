@@ -19,11 +19,7 @@
             {% include "audio.html" %}
             {% if videos %}
             {% for v in videos %}
-            <div class="ratio ratio-16x9 border mb-3">
-              <iframe src="https://www.youtube.com/embed/{{ v.id }}?modestbranding=1&rel=0"
-                      title="{{ v.title }} demo"
-                      allowfullscreen></iframe>
-            </div>
+            {% youtube v.id, v.title + " demo", "border mb-3" %}
             {% if transcripts[v.id] %}
             <div class="mb-4">
               {% set transcriptId = v.id %}
