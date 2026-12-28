@@ -14,9 +14,12 @@ import CleanCSS from "clean-css";
 import htmlmin from "html-minifier-terser";
 import Image from "@11ty/eleventy-img";
 import { execSync } from "child_process";
+import plainLanguage from './_config/plain-language.js'
 
 /** @param {import("@11ty/eleventy").UserConfig} eleventyConfig */
 export default async function (eleventyConfig) {
+    // {% abbr %} and {% term %} shortcodes (WCAG 3.1.3, 3.1.4)
+    eleventyConfig.addPlugin(plainLanguage, { glossaryUrl: '/glossary/' })
 
     // Rebuild scripts/bundle.css from its sources before every build (and
     // every --serve rebuild), so editing public/css/scangov.css can never

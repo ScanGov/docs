@@ -1,7 +1,7 @@
 ---
 title: "Single sign-on"
 date: 2026-04-24
-modified: 
+modified: 2026-12-28
 author: ScanGov
 description: "Log into ScanGov with one shared account."
 icon: "fa-solid fa-arrow-right-to-bracket"
@@ -37,7 +37,7 @@ Configure the application with these settings:
 |---|---|
 | App integration name | ScanGov |
 | Grant type | Authorization Code |
-| Sign-in redirect URI | `https://my.scangov.com/auth/callback` |
+| Sign-in redirect {% abbr "URI" %} | `https://my.scangov.com/auth/callback` |
 | Sign-out redirect URI | Leave blank |
 | Controlled access | Assign to the groups or people who should have access |
 

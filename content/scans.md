@@ -1,6 +1,7 @@
 ---
 title: "Scans"
 date: 2026-04-27
+modified: 2026-12-28
 description: "How ScanGov scans work."
 icon: "fa-solid fa-bars-progress"
 category: "getting-started"
@@ -26,7 +27,7 @@ Custom scheduling (e.g. weekly) isn't available yet.
 ## Scan configuration
 
 ### Adding a domain
-Add a domain from the home screen and we'll automatically find and scan the first 1,000 URLs, based on your site's sitemap.
+Add a domain from the home screen and we'll automatically find and scan the first 1,000 URLs, based on your site's {% term "sitemap" %}.
 
 ### Limiting which URLs are scanned
 Use the [URLs](/urlset) page to narrow scan scope to specific pages, exclude pages you don't want scanned, or re-sync your page list against your sitemap.
