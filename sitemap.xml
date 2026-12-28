@@ -6,11 +6,11 @@
   </url>
   <url>
     <loc>https://docs.scangov.org/data/</loc>
-    <lastmod>2024-02-17T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/grades/</loc>
-    <lastmod>2026-07-17T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/help/</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://docs.scangov.org/changelog/</loc>
-    <lastmod>2026-07-25T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/media/</loc>
@@ -74,23 +74,23 @@
   </url>
   <url>
     <loc>https://docs.scangov.org/indicators/</loc>
-    <lastmod>2026-12-06T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/scorecard/</loc>
-    <lastmod>2026-10-25T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/single-sign-on/</loc>
-    <lastmod>2026-04-24T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/scans/</loc>
-    <lastmod>2026-04-27T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/filters/</loc>
-    <lastmod>2026-05-02T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/accessibility-statement/</loc>
@@ -114,23 +114,23 @@
   </url>
   <url>
     <loc>https://docs.scangov.org/readability/</loc>
-    <lastmod>2026-10-24T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/tasklist/</loc>
-    <lastmod>2026-12-06T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/download-issues/</loc>
-    <lastmod>2026-12-06T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/status-bar/</loc>
-    <lastmod>2026-07-21T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/pulse/</loc>
-    <lastmod>2026-07-25T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/broken-links/</loc>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://docs.scangov.org/video-accessibility/</loc>
-    <lastmod>2026-10-04T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/accounts/</loc>
@@ -146,11 +146,15 @@
   </url>
   <url>
     <loc>https://docs.scangov.org/urlset/</loc>
-    <lastmod>2026-10-16T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/wcag/</loc>
-    <lastmod>2026-12-06T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.scangov.org/glossary/</loc>
+    <lastmod>2026-12-28T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://docs.scangov.org/people/</loc>
