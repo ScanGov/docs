@@ -132,9 +132,9 @@
     "icon": "fa-solid fa-circle-play",
     "category": "getting-started",
     "url": "/demo/",
-    "content": "<h2>ScanGov Standards</h2>\n<p><a href=\"https://standards.scangov.org\">ScanGov Standards</a> demo:</p>\n<div class=\"ratio ratio-16x9 border\">\n  <iframe src=\"https://www.youtube.com/embed/-THbBQxi-FY?modestbranding=1&rel=0\" title=\"ScanGov Standards demo\" allowfullscreen></iframe>\n</div>\n<h2>Project ScanGov</h2>\n<p><a href=\"https://scangov.org\">Project ScanGov</a> demo:</p>\n<div class=\"ratio ratio-16x9 border\">\n  <iframe src=\"https://www.youtube.com/embed/Fk3OSKZtJIc?modestbranding=1&rel=0\" title=\"Project ScanGov demo\" allowfullscreen></iframe>\n</div>",
+    "content": "<h2>ScanGov Standards</h2>\n<p><a href=\"https://standards.scangov.org\">ScanGov Standards</a> demo:</p>\n<p>{% youtube &quot;-THbBQxi-FY&quot;, &quot;ScanGov Standards demo&quot;, &quot;border&quot; %}</p>\n<h2>Project ScanGov</h2>\n<p><a href=\"https://scangov.org\">Project ScanGov</a> demo:</p>\n<p>{% youtube &quot;Fk3OSKZtJIc&quot;, &quot;Project ScanGov demo&quot;, &quot;border&quot; %}</p>\n",
     "videos": [],
-    "updated": "2025-03-22"
+    "updated": "2026-12-27"
   },
   {
     "key": "download-issues",
