@@ -67,6 +67,17 @@ const frontmatterExempt = new Set([
   'security.njk', 'sitemap.njk',
 ]);
 
+// The {% youtube id, title, classes %} shortcode only runs in the Eleventy
+// build, so turn it into a plain YouTube embed here. Readers of this export
+// (my.scangov.com) do not load the click-to-play script the docs site uses.
+function expandYoutube(body) {
+  return body.replace(/\{%-?\s*youtube\s+"([^"]+)"\s*,\s*"([^"]*)"(?:\s*,\s*"([^"]*)")?\s*-?%\}/g, (match, id, title, classes = '') => {
+    const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    const cls = ['ratio', 'ratio-16x9', ...classes.split(/\s+/).filter((c) => c && !/^ratio/.test(c))].join(' ');
+    return `<div class="${esc(cls)}">\n  <iframe src="https://www.youtube.com/embed/${esc(id)}?modestbranding=1&rel=0" title="${esc(title)}" allowfullscreen></iframe>\n</div>`;
+  });
+}
+
 function checkFrontmatter(file, frontmatter) {
   if (frontmatterExempt.has(file)) return [];
   const missing = ['title', 'description', 'icon'].filter((field) => !extractField(frontmatter, field));
@@ -98,7 +109,7 @@ for (const file of files) {
 
   let content;
   if (file.endsWith('.md')) {
-    content = md.render(body.trim());
+    content = md.render(expandYoutube(body.trim()));
   } else {
     // .njk files (e.g. guidance.njk) aren't rendered here — they use loops
     // over other synced data that this script doesn't have access to.
