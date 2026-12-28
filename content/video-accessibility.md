@@ -1,6 +1,7 @@
 ---
 title: "Video accessibility"
 date: 2026-10-04
+modified: 2026-12-28
 description: "How ScanGov checks videos on your site for captions and descriptive titles."
 icon: "fa-solid fa-video"
 category: "product"
@@ -8,7 +9,7 @@ topics:
   - ScanGov
 ---
 
-ScanGov checks the video on every page it scans and flags the issues that keep people who are deaf, hard of hearing, or using a screen reader from getting the same information as everyone else. Failing pages add tasks to your [tasklist](/tasklist/).
+ScanGov checks the video on every page it scans and flags the issues that keep people who are deaf, hard of hearing, or using a {% term "screen-reader" %} from getting the same information as everyone else. Failing pages add tasks to your [tasklist](/tasklist/).
 
 ## What ScanGov checks
 

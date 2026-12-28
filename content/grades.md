@@ -1,7 +1,7 @@
 ---
 title: "Grades"
 date: 2024-02-17
-modified: 2026-07-17
+modified: 2026-12-28
 description: "How ScanGov scores and grades a site."
 icon: "fa-solid fa-graduation-cap"
 category: "getting-started"
@@ -15,7 +15,7 @@ Every score is a percentage: the share of applicable [standards](/standards) a s
 
 Standards are grouped into five categories:
 
-* Botability — can bots and crawlers read and index your site correctly?
+* {% term "botability", "Botability" %} — can bots and {% term "crawler", "crawlers" %} read and index your site correctly?
 * Accessibility — can everyone, including people using assistive technology, use your site?
 * Usability — is your site easy to find, navigate, and use?
 * Security — does your site protect visitors and their data?

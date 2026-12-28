@@ -28,7 +28,8 @@
   ]},
   { "title": "Standards & guidance", "items": [
     { "title": "Standards", "url": "/standards/", "icon": "fa-solid fa-certificate" },
-    { "title": "Guidance", "url": "/guidance/", "icon": "fa-solid fa-scroll" }
+    { "title": "Guidance", "url": "/guidance/", "icon": "fa-solid fa-scroll" },
+    { "title": "Glossary", "url": "/glossary/", "icon": "fa-solid fa-spell-check" }
   ]},
   { "title": "About & policies", "items": [
     { "title": "Brand", "url": "/brand/", "icon": "fa-solid fa-spray-can-sparkles" },

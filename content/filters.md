@@ -1,6 +1,7 @@
 ---
 title: "Filters"
 date: 2026-05-02
+modified: 2026-12-28
 description: "Filters let you save a focused view of your scan data, scoped to specific sites, topics, and URL paths, and share it with teammates."
 icon: "fa-solid fa-filter"
 category: "product"
@@ -20,7 +21,7 @@ This page is available from the About tab on the Filters page itself, so you don
 Choose which domains the filter applies to. You can include one or more sites from your organization.
 
 ### Topics
-Narrow the filter to specific scan topic areas: Botability, Accessibility, Usability, Security, or Readability.
+Narrow the filter to specific scan topic areas: {% term "botability", "Botability" %}, Accessibility, Usability, Security, or Readability.
 
 ### URL filter
 Use the "URL starts with" field to limit results to a specific path (e.g. `/agencies/hhs`). Matching pages will appear based on the path you enter.

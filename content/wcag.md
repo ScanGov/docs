@@ -1,6 +1,7 @@
 ---
 title: "WCAG"
 date: 2026-12-06
+modified: 2026-12-28
 description: "How ScanGov checks your site against WCAG versions and levels."
 icon: "fa-solid fa-universal-access"
 category: "product"
@@ -54,7 +55,7 @@ Grades and scores do not change. You do not need to rescan.
 
 ## Review your issues
 
-Open the [Accessibility](https://standards.scangov.org/accessibility/) indicator. The WCAG card shows how many checks fail for your target. Select the card to see those issues. The issues list and the [tasklist](/tasklist) Accessibility tab start with every [accessibility](https://standards.scangov.org/accessibility/) issue. Select the WCAG tab to see only the issues for your target.
+Open the [Accessibility](https://standards.scangov.org/accessibility/) {% term "indicator" %}. The WCAG card shows how many checks fail for your target. Select the card to see those issues. The issues list and the [tasklist](/tasklist) Accessibility tab start with every [accessibility](https://standards.scangov.org/accessibility/) issue. Select the WCAG tab to see only the issues for your target.
 
 The WCAG column names the rule each check tests. "Not a direct WCAG match" means a failed check does not always break a [WCAG rule](https://standards.scangov.org/wcag/). These issues still count toward your accessibility score.
 
@@ -62,6 +63,6 @@ On [scangov.org](https://scangov.org), the WCAG card always uses WCAG 2.2 AA and
 
 ## What the count means
 
-The count covers automated checks only. They can find many problems, but they cannot test every [WCAG rule](https://standards.scangov.org/wcag/). Zero issues does not mean your site fully meets WCAG. Test by hand too, with a keyboard and a screen reader.
+The count covers automated checks only. They can find many problems, but they cannot test every [WCAG rule](https://standards.scangov.org/wcag/). Zero issues does not mean your site fully meets WCAG. Test by hand too, with a keyboard and a {% term "screen-reader" %}.
 
 A few checks are stricter than WCAG. A page can fail one and still meet the rule.

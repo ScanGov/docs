@@ -1,7 +1,7 @@
 ---
 title: "Scorecard"
 date: 2025-07-03
-modified: 2026-10-25
+modified: 2026-12-28
 description: "About ScanGov digital experience scorecards."
 icon: "fa-solid fa-star"
 category: "product"
@@ -17,7 +17,7 @@ videos:
 A ScanGov scorecard is a public status report that shows how a website meets established [digital experience standards](https://standards.scangov.org). It shows the site's overall grade and a grade for each [indicator](/indicators):
 
 - Accessibility
-- Botability
+- {% term "botability", "Botability" %}
 - Readability
 - Security
 - Usability

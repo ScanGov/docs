@@ -1,7 +1,7 @@
 ---
 title: "Changelog"
 date: 2025-02-15
-modified: 2026-07-25
+modified: 2026-12-28
 author: ScanGov
 description: "Timeline of website changes."
 icon: "fa-solid fa-timeline"
@@ -24,4 +24,4 @@ Changelog tracks changes in a site's compliance with digital experience [standar
 
 ## Dates
 
-Changelog dates reflect ScanGov scraper times and NOT when actual changes were made.
+Changelog dates reflect ScanGov scraper times and not when actual changes were made.

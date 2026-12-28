@@ -1,6 +1,7 @@
 ---
 title: "URLs"
 date: 2026-10-16
+modified: 2026-12-28
 description: "How to control which pages ScanGov scans on your site."
 icon: "fa-solid fa-link"
 category: "product"
@@ -14,7 +15,7 @@ Each site has a URLs page (in the site sidebar) for controlling exactly which pa
 
 The pages currently being scanned. Search the list, then select URLs and click Remove to stop scanning them. Select all and Deselect all help with bulk changes. Removing saves right away, and removed pages move to Retired with the reason "Removed by user". Retired pages are excluded from your site's score.
 
-Reset from sitemap re-syncs your page list against your site's current sitemap, then shows a summary of what changed:
+Reset from {% term "sitemap" %} re-syncs your page list against your site's current sitemap, then shows a summary of what changed:
 
 * New sitemap pages are added
 * Pages back in the sitemap are reactivated

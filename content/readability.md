@@ -1,7 +1,7 @@
 ---
 title: "Readability"
 date: 2026-07-17
-modified: 2026-10-24
+modified: 2026-12-28
 description: "How ScanGov measures the readability of your content."
 icon: "fa-solid fa-book-open"
 category: "product"
@@ -17,7 +17,7 @@ ScanGov measures how easy a page is to read with two public formulas:
 * [Automated Readability Index (ARI)](https://standards.scangov.org/automated-readability-index) estimates the U.S. grade level a reader needs. It uses letters per word and words per sentence.
 * [Flesch–Kincaid readability tests](https://standards.scangov.org/flesch-kincaid) give a similar grade level. They use syllables per word and words per sentence.
 
-Plain language helps people find answers and act on them. Readability is its own [indicator](/indicators) with one check, reading level.
+Plain language helps people find answers and act on them. Readability is its own [indicator](/indicators) with one check, {% term "reading-level" %}.
 
 ## How a page passes
 
