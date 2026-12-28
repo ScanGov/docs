@@ -1,6 +1,7 @@
 ---
 title: "Accounts"
 date: 2026-10-14
+modified: 2026-12-28
 description: "ScanGov account information."
 icon: "fa-solid fa-user-group"
 category: "account"
@@ -16,7 +17,7 @@ topics:
 Based on your role, you can:
 
 * Configure your [organization](https://my.scangov.com/organization)
-* Add [sites](https://my.scangov.com/scan)
+* [Add sites](https://my.scangov.com/scan)
 * Manage [domains](https://my.scangov.com/domainconfig)
 * Set up [single sign-on](https://my.scangov.com/sso-config)
 * Invite [people](https://my.scangov.com/members)
