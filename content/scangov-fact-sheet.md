@@ -23,7 +23,7 @@ Early press:
 - [New Open Source Initiative Highlights Flaws in State Government Websites](https://www.govtech.com/podcasts/new-open-source-initiative-highlights-flaws-in-state-government-websites) (Government Technology)
 - [‘ScanGov’ debuts with digital experience ratings for 50 states](https://statescoop.com/scangov-government-website-tracker-2024/) (StateScoop)
 - [State websites average ‘A’ grade for URL configuration, ‘F’ for sitemaps](https://statescoop.com/state-website-accessibility-sitemaps-failing-grade/) (StateScoop)
-- [On some basic metadata practices, US government gets an ‘F,’ per new online tracker](https://fedscoop.com/on-some-basic-metadata-practices-us-government-gets-an-f-per-new-online-tracker/) (FedScoop)
+- [On some basic metadata practices, U.S. government gets an ‘F,’ per new online tracker](https://fedscoop.com/on-some-basic-metadata-practices-us-government-gets-an-f-per-new-online-tracker/) (FedScoop)
 - [2024.01.31 edition](https://www.data-is-plural.com/archive/2024-01-31-edition/) (Data is Plural)
 
 ## How it's going
